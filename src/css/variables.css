@@ -1,0 +1,44 @@
+@font-face {
+    font-family: 'Barlow';
+    src: url("../../fonts/Barlow/Barlow-SemiBold.woff2");
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Fraunces';
+    src: url("../../fonts/Fraunces/Fraunces_72pt-Black.woff2");
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+:root {
+    /* Colors */
+    --White: #fff;
+    --Black: #000;
+
+    --Green-800: rgb(36,85,73);
+    --Green-600: rgb(62,116,103);
+    --Green-500: rgb(69,141,126);
+    --Green-300 : rgb(144,212,198);
+
+    --Grey-950 : rgb(46,48,62);
+    --Grey-600 : rgb(91,99,109);
+    --Grey-550 : rgb(128,131,151);
+    --Grey-400 : rgb(167,170,173);
+
+    --Blue-950 : rgb(5,44,59);
+    --Blue-800 : rgb(25,83,108);
+
+    --Red-400 : rgb(254,119,102);
+
+    --Yellow-500 : rgb(250,212,0);
+
+
+    --font-Fraunces: 'Fraunces',sans-serif;
+    --font-Barlow: 'Barlow',sans-serif;
+    
+}
